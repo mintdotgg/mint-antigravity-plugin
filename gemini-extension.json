@@ -1,0 +1,11 @@
+{
+  "name": "mint",
+  "version": "0.1.2",
+  "description": "Create 3D models, worlds, materials, and asset packs with Mint MCP.",
+  "mcpServers": {
+    "mint": {
+      "type": "http",
+      "url": "https://mcp.mint.gg/mcp"
+    }
+  }
+}
