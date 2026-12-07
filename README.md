@@ -22,4 +22,14 @@ Install the plugin with Google Antigravity and sign in to Mint when prompted. Th
 
 These checks are read-only and use no Mint Credits. Generation uses Credits from the connected account. Choose the Modeler quality tier and confirm the request before starting paid work.
 
+## Create your first model
+
+After connecting, give Gemini CLI or Antigravity a concrete model request. For example:
+
+> Use Mint to create a low-poly treasure chest as a 3D model. Check my available Credits and tell me the maximum Credits for Low quality. Wait for my approval before starting.
+
+After you approve the budget, the assistant can start the build and check its progress. When it finishes, ask for the GLB download link. You can describe a different object or provide reference images in your request.
+
+If Mint asks you to reconnect, run `/mcp auth mint` in Gemini CLI and review the requested access. The [Mint MCP setup guide](https://docs.mint.gg/integrations/mcp) covers account authorization and supported clients.
+
 [Tool reference](https://mcp.mint.gg/docs) · [Access and Credits](https://docs.mint.gg/integrations/mcp) · [Privacy](https://docs.mint.gg/privacy) · [Support](https://docs.mint.gg/support)
