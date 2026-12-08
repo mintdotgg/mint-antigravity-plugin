@@ -12,7 +12,13 @@ Start a new Gemini CLI session and use `/mcp` to find the `mint` server. To conn
 
 ## Install in Google Antigravity
 
-Install the plugin with Google Antigravity and sign in to Mint when prompted. The plugin uses OAuth to connect to `https://mcp.mint.gg/mcp`. Review the requested access in the Mint consent screen. You can connect through the Antigravity CLI with the [Mint setup guide](https://mint.gg/guides/connect-mint-to-antigravity).
+Google moved consumer Gemini CLI users to Antigravity CLI. Install the Mint plugin in Antigravity CLI and sign in to Mint with OAuth (`https://mcp.mint.gg/mcp`):
+
+```sh
+agy plugin install https://github.com/mintdotgg/mint-antigravity-plugin
+```
+
+Open `/mcp` in Antigravity, select `mint`, and choose **Authenticate**. Review the requested access in the Mint consent screen. See [Connect Mint MCP to Gemini and Antigravity](https://docs.mint.gg/integrations/gemini) or the [Antigravity setup guide](https://mint.gg/guides/connect-mint-to-antigravity).
 
 ## Check the connection
 
@@ -32,4 +38,4 @@ After you approve the budget, the assistant can start the build and check its pr
 
 If Mint asks you to reconnect, run `/mcp auth mint` in Gemini CLI and review the requested access. The [Mint MCP setup guide](https://docs.mint.gg/integrations/mcp) covers account authorization and supported clients.
 
-[Tool reference](https://mcp.mint.gg/docs) · [Access and Credits](https://docs.mint.gg/integrations/mcp) · [Privacy](https://docs.mint.gg/privacy) · [Support](https://docs.mint.gg/support)
+[Gemini & Antigravity docs](https://docs.mint.gg/integrations/gemini) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-antigravity-plugin) · [Tool reference](https://mcp.mint.gg/docs) · [Access and Credits](https://docs.mint.gg/integrations/mcp) · [Privacy](https://docs.mint.gg/privacy) · [Support](https://docs.mint.gg/support)
