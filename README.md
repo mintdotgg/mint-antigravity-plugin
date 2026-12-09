@@ -38,4 +38,4 @@ After you approve the budget, the assistant can start the build and check its pr
 
 If Mint asks you to reconnect, run `/mcp auth mint` in Gemini CLI and review the requested access. The [Mint MCP setup guide](https://docs.mint.gg/integrations/mcp) covers account authorization and supported clients.
 
-[Gemini & Antigravity docs](https://docs.mint.gg/integrations/gemini) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-antigravity-plugin) · [Tool reference](https://mcp.mint.gg/docs) · [Access and Credits](https://docs.mint.gg/integrations/mcp) · [Privacy](https://docs.mint.gg/privacy) · [Support](https://docs.mint.gg/support)
+[Gemini & Antigravity docs](https://docs.mint.gg/integrations/gemini) · [3D-only MCP (`/mcp/3d`)](https://docs.mint.gg/integrations/mcp) · [Credit Packs from $5](https://mint.gg/packs) · [Pricing & Credits](https://docs.mint.gg/guides/pricing-credits-and-packs) · [Free CC0 3D models (8,900+)](https://mint.gg/free-3d-models?ref=github-antigravity-plugin) · [Tool reference](https://mcp.mint.gg/docs) · [Privacy](https://docs.mint.gg/privacy) · [Support](https://docs.mint.gg/support)
