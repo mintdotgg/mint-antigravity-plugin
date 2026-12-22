@@ -1,7 +1,7 @@
 {
   "name": "mint",
-  "version": "0.1.2",
-  "description": "Create 3D models, worlds, materials, and asset packs with Mint MCP.",
+  "version": "0.2.0",
+  "description": "Find free CC0 3D models, or build custom ones with Mint Credits.",
   "mcpServers": {
     "mint": {
       "type": "http",

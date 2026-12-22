@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "mint",
   "displayName": "Mint",
-  "version": "0.1.2",
-  "description": "Create 3D models, worlds, materials, and asset packs from Antigravity. Inspect your Mint projects and retrieve finished assets, including GLB models.",
+  "version": "0.2.0",
+  "description": "Add 3D models to your project: save a free CC0 GLB from Mint's library of 9,000+ models, or use Mint Credits to build a custom one from text or photos.",
   "logo": "assets/mint.png",
   "author": {
     "name": "Mint",
@@ -13,14 +13,18 @@
   "license": "MIT",
   "keywords": [
     "3d",
-    "models",
+    "3d-models",
     "glb",
-    "three-js"
+    "gltf",
+    "three-js",
+    "cc0",
+    "game-assets",
+    "text-to-3d"
   ],
   "suggestedPrompts": [
-    "List my active Mint projects without creating a new one.",
-    "Show my most recent Mint models and their current statuses.",
-    "Find the GLB download for a completed model in my Mint account."
+    "Find a free treasure chest in Mint's library at mint.gg/free-3d-models and save the GLB in this project.",
+    "Build a small Three.js scene with free models from mint.gg/free-3d-models: a cabin, pine trees and a campfire.",
+    "Build a custom 3D model with Mint. Ask me what I want, tell me the cost and wait for my OK."
   ],
   "repository": "https://github.com/mintdotgg/mint-antigravity-plugin"
 }
