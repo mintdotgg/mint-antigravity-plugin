@@ -46,7 +46,7 @@ Describe the object. For example:
 
 > Use Mint to create a low-poly treasure chest as a 3D model. Check my available Credits and tell me the maximum Credits for Low quality. Wait for my approval before starting.
 
-After you approve the budget, the assistant starts the build and checks its progress. A Low build usually takes 5 to 20 minutes. When it finishes, ask for the GLB. You can also ask for a change. That is a new build with its own cost, up to 2,000 Credits at Low, and the original is kept.
+After you approve the budget, the assistant starts the build and checks its progress. A Low build usually takes 2 to 4 minutes, longer when Mint is busy. When it finishes, ask for the GLB. You can also ask for a change. That is a new build with its own cost, up to 2,000 Credits at Low, and the original is kept.
 
 To build from a photo, give its public web address. For a photo on your computer, use [Image to 3D](https://mint.gg/image-to-3d) on the website.
 

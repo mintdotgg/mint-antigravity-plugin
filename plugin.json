@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "mint",
   "displayName": "Mint",
-  "version": "0.2.0",
-  "description": "Add 3D models to your project: save a free CC0 GLB from Mint's library of 9,000+ models, or use Mint Credits to build a custom one from text or photos.",
+  "version": "0.2.1",
+  "description": "3D models for games, websites, Three.js and 3D printing: save free CC0 GLBs from a library of 9,000+, or generate your own from text or images with Mint Credits.",
   "logo": "assets/mint.png",
   "author": {
     "name": "Mint",
@@ -12,14 +12,18 @@
   "homepage": "https://mint.gg/guides/connect-mint-to-antigravity",
   "license": "MIT",
   "keywords": [
-    "3d",
-    "3d-models",
-    "glb",
-    "gltf",
-    "three-js",
-    "cc0",
+    "3d-model-generator",
     "game-assets",
-    "text-to-3d"
+    "game-development",
+    "text-to-3d",
+    "image-to-3d",
+    "threejs",
+    "fbx",
+    "stl",
+    "unity",
+    "unreal",
+    "godot",
+    "blender"
   ],
   "suggestedPrompts": [
     "Find a free treasure chest in Mint's library at mint.gg/free-3d-models and save the GLB in this project.",
