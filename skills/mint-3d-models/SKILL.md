@@ -7,9 +7,15 @@ description: Find a free ready-made 3D model (GLB) or have Mint build a custom o
 
 There are two ways to get a model. If the user has not asked for something custom, try the free library first.
 
-## 1. A ready-made model from the free library
+## 1. Free 3D models and simple shapes via Mint MCP (0 Credits)
 
-Mint's library has more than 9,000 CC0 models. Commercial projects may use them, and no attribution is needed. Searching it takes no sign-in, no Mint tool and no Mint Credits.
+Mint's library has thousands of free CC0 models (commercial use allowed, no attribution needed), and Mint can also generate simple geometric/printable parts — all using **0 Credits** right through Mint MCP (no sign-in required for these three tools):
+
+- **Search ready-made CC0 models:** call `search_free_3d_models` with a plain English query (e.g. `{"query": "treasure chest"}` or `{"query": "pine tree", "limit": 3}`).
+- **Preview & get direct GLB download link:** call `show_free_3d_model` with a returned `slug` (e.g. `{"slug": "a-pose-male-character"}`) to open the 3D viewer and get `glbUrl` and `pageUrl`.
+- **Make a simple geometric or 3D-printable part (0 Credits):** call `make_simple_3d_model` with a plain English request (e.g. `{"request": "gear with 24 teeth"}`, `"box 80 x 60 x 40 mm"`, `"wall hook"`, `"keychain with the name Emma"`) to get ready-to-download GLB, STL, and 3MF files.
+
+If Mint MCP is not connected yet, you can also search the full 9,000+ CC0 catalog over HTTP without sign-in:
 
 1. Fetch `https://mint.gg/free-3d-models/search.json?q=treasure+chest&style=low-poly`. Put one or two plain English words for the object in `q`, not the style. Optional: `style` (`realistic`, `stylized` or `low-poly`), `max_triangles`, and `limit` (at most 24). If nothing matches, drop `style` and `max_triangles` first.
 2. Read `match` in the answer. `named` means models carry those words in their name. `related` means these are the closest ones, and `hint` says how they were found. `none` means nothing matched; try one plain noun.

@@ -4,11 +4,13 @@ Put 3D models in your project. Save one from Mint's free library of more than 9,
 
 ## What to ask first
 
-These work right after you install, and need no Mint Credits. Antigravity asks before it opens mint.gg; choose **Allow**.
+These work right after you install using Mint MCP's built-in **0-Credit** tools (`search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model`) — no Mint Credits required (or connect the [no-account free library server](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=antigravity_plugin#free-library) at `https://mcp.mint.gg/mcp/library`):
 
-> Find a free treasure chest in Mint's library at mint.gg/free-3d-models and save the GLB in this project.
+> Use Mint MCP to find a free CC0 treasure chest (`search_free_3d_models`), show it in 3D (`show_free_3d_model`), and save the GLB in this project.
 
-> Build a small Three.js scene with free models from mint.gg/free-3d-models: a cabin, pine trees and a campfire.
+> Use Mint MCP to make a printable 24-tooth gear (`make_simple_3d_model`) and give me the STL and GLB links — 0 Credits.
+
+> Build a small Three.js scene with free CC0 models from Mint: a cabin, pine trees and a campfire.
 
 This one uses Mint Credits. It asks the assistant to tell you the cost and wait for your OK:
 
