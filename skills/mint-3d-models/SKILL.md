@@ -1,32 +1,36 @@
 ---
 name: mint-3d-models
-description: Find a free ready-made 3D model (GLB) or have Mint build a custom one. Use when a game, website, Three.js, React Three Fiber, Babylon.js, Unity, Unreal, Godot, AR or 3D printing project needs a 3D model, prop, character, vehicle, plant, building or placeholder, or when the user asks about Mint, their Mint models or Mint Credits.
+description: Find a free ready-made 3D model (GLB), make a simple one to order at once, or have Mint build a custom one. Use when a game, website, Three.js, React Three Fiber, Babylon.js, Unity, Unreal, Godot, AR or 3D printing project needs a 3D model, prop, character, vehicle, plant, building or placeholder, or when the user asks about Mint, their Mint models or Mint Credits.
 ---
 
 # 3D models from Mint
 
-There are two ways to get a model. If the user has not asked for something custom, try the free library first.
+There are three ways to get a model. The first two are free and work before the user signs in to Mint. If the user has not asked for something custom, try the free library first.
 
-## 1. Free 3D models and simple shapes via Mint MCP (0 Credits)
+## 1. A ready-made model from the free library
 
-Mint's library has thousands of free CC0 models (commercial use allowed, no attribution needed), and Mint can also generate simple geometric/printable parts — all using **0 Credits** right through Mint MCP (no sign-in required for these three tools):
+Mint's library has more than 9,000 CC0 models. Commercial projects may use them, and no attribution is needed. Searching it takes no sign-in and no Mint Credits.
 
-- **Search ready-made CC0 models:** call `search_free_3d_models` with a plain English query (e.g. `{"query": "treasure chest"}` or `{"query": "pine tree", "limit": 3}`).
-- **Preview & get direct GLB download link:** call `show_free_3d_model` with a returned `slug` (e.g. `{"slug": "a-pose-male-character"}`) to open the 3D viewer and get `glbUrl` and `pageUrl`.
-- **Make a simple geometric or 3D-printable part (0 Credits):** call `make_simple_3d_model` with a plain English request (e.g. `{"request": "gear with 24 teeth"}`, `"box 80 x 60 x 40 mm"`, `"wall hook"`, `"keychain with the name Emma"`) to get ready-to-download GLB, STL, and 3MF files.
-
-If Mint MCP is not connected yet, you can also search the full 9,000+ CC0 catalog over HTTP without sign-in:
-
-1. Fetch `https://mint.gg/free-3d-models/search.json?q=treasure+chest&style=low-poly`. Put one or two plain English words for the object in `q`, not the style. Optional: `style` (`realistic`, `stylized` or `low-poly`), `max_triangles`, and `limit` (at most 24). If nothing matches, drop `style` and `max_triangles` first.
+1. Call `search_free_3d_models` once for each object. Put one or two plain English words for the object in `query`, not the style. Optional: `style` (`realistic`, `stylized` or `low-poly`), `max_triangles`, and `limit` (at most 12). If nothing matches, drop `style` and `max_triangles` first. If Mint's tools are not there, fetch `https://mint.gg/free-3d-models/search.json?q=treasure+chest`, which answers the same way.
 2. Read `match` in the answer. `named` means models carry those words in their name. `related` means these are the closest ones, and `hint` says how they were found. `none` means nothing matched; try one plain noun.
-3. Each model has `name`, `triangles`, `glbBytes`, `glbUrl`, `pageUrl` and `previewImageUrl`, plus `fbxUrl`, `objUrl` (a ZIP), `stlUrl` and `usdzUrl` where those files exist. If the request is clear, take the best match and say which one it is. If several would do, show up to three with their `pageUrl`, so the user can turn them in 3D and choose.
+3. Each model has `slug`, `name`, `triangles`, `glbBytes`, `glbUrl`, `pageUrl` and `previewImageUrl`, plus `fbxUrl`, `objUrl` (a ZIP), `stlUrl` and `usdzUrl` where those files exist. If the request is clear, take the best match and say which one it is. If several would do, show up to three with their `pageUrl`, so the user can turn them in 3D and choose. `show_free_3d_model` opens one by its `slug` where the app can show it.
 4. Save the file in the project under a `.glb` name, because most addresses do not end in one: `curl -fL --create-dirs -o public/models/treasure-chest.glb "<glbUrl>"`. Use your own copy, so the project keeps working offline and when a file moves. In Antigravity, sandboxed terminal commands have no network until the user allows the site. Allowing `mint.gg` also covers `cdn.mint.gg`.
 5. Put it to work. In a web project, load it with `GLTFLoader` (Three.js) or `useGLTF` from `@react-three/drei` (React Three Fiber), add light, and frame the camera on its bounding box.
 6. Set the size and the height yourself. In nearly every file the longest side is about 1.9 m, so a candy cane comes out as big as an oak tree. Scale each model to its real size. Most files have their origin in the middle, so then raise each one until the lowest point of its bounding box is at 0.
 
 Library models are static: no rig and no animation. STL files are in millimeters and most open about 1,900 mm long, so scale them to the print size. `style=low-poly` is about the look; use `max_triangles` when the triangle count matters.
 
-## 2. A custom model built by Mint
+## 2. A simple object made to order
+
+`make_simple_3d_model` makes one of 250 kinds of simple objects at once, in the size, colors and counts that the user wants and with a name on it: a keychain with the name Emma, a gear with 24 teeth, a box 80 x 60 x 40 mm, a phone stand, a red castle 20 cm tall. It takes no sign-in and no Credits.
+
+1. Put one object in plain English into `request`: what it is, its size as a whole, counts, colors, a name. The measure of a part, such as the walls of a box, the hole of a gear or the cable in an organizer, goes into `settings` by the name that the answer lists for it.
+2. The answer says what it understood and what it did not use, and has `glbUrl`, for most kinds also `stlUrl` and `threeMfUrl` for a 3D printer, the size in millimeters, and `settings` that you can change with a second call. Send every setting that is to stay changed again.
+3. Save the files as in step 4 above. The GLB is in meters, so it already has its real size.
+
+The objects come from ready patterns, not from AI. For people, animals and finished props use the library.
+
+## 3. A custom model built by Mint
 
 Mint Modeler builds a textured, static GLB from a description, from photos, or from both. It uses Mint Credits from the connected account.
 

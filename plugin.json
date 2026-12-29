@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "mint",
   "displayName": "Mint",
-  "version": "0.2.1",
-  "description": "3D models for games, websites, Three.js and 3D printing: save free CC0 GLBs from a library of 9,000+, or generate your own from text or images with Mint Credits.",
+  "version": "0.3.0",
+  "description": "3D models for games, websites, Three.js and 3D printing: search 9,000+ free CC0 GLBs and make simple objects to order without signing in, or generate your own from text or images with Mint Credits.",
   "logo": "assets/mint.png",
   "author": {
     "name": "Mint",
@@ -26,8 +26,8 @@
     "blender"
   ],
   "suggestedPrompts": [
-    "Find a free treasure chest in Mint's library at mint.gg/free-3d-models and save the GLB in this project.",
-    "Build a small Three.js scene with free models from mint.gg/free-3d-models: a cabin, pine trees and a campfire.",
+    "Use Mint to find a free treasure chest and save the GLB in this project.",
+    "Build a small Three.js scene with free models from Mint: a cabin, pine trees and a campfire.",
     "Build a custom 3D model with Mint. Ask me what I want, tell me the cost and wait for my OK."
   ],
   "repository": "https://github.com/mintdotgg/mint-antigravity-plugin"

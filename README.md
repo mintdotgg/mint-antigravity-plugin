@@ -1,16 +1,16 @@
 # Mint for Google Antigravity and Gemini CLI
 
-Put 3D models in your project. Save one from Mint's free library of more than 9,000 CC0 models, or use Mint Credits to have a custom GLB built from a description or photos.
+Put 3D models in your project. Find one among Mint's more than 9,000 free CC0 models, have a simple object made to order for free, or use Mint Credits to have a custom GLB built from a description or photos.
 
 ## What to ask first
 
-These work right after you install using Mint MCP's built-in **0-Credit** tools (`search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model`) — no Mint Credits required (or connect the [no-account free library server](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=antigravity_plugin#free-library) at `https://mcp.mint.gg/mcp/library`):
+These work right after you install, before you sign in, and need no Mint Credits. Antigravity asks before it saves a file from mint.gg; choose **Allow**.
 
-> Use Mint MCP to find a free CC0 treasure chest (`search_free_3d_models`), show it in 3D (`show_free_3d_model`), and save the GLB in this project.
+> Use Mint to find a free treasure chest and save the GLB in this project.
 
-> Use Mint MCP to make a printable 24-tooth gear (`make_simple_3d_model`) and give me the STL and GLB links — 0 Credits.
+> Build a small Three.js scene with free models from Mint: a cabin, pine trees and a campfire.
 
-> Build a small Three.js scene with free CC0 models from Mint: a cabin, pine trees and a campfire.
+> Use Mint to make a keychain with the name Emma, and save the STL for my 3D printer.
 
 This one uses Mint Credits. It asks the assistant to tell you the cost and wait for your OK:
 
@@ -19,6 +19,7 @@ This one uses Mint Credits. It asks the assistant to tell you the cost and wait 
 ## What it costs
 
 - **The free library:** nothing, and no account. The models are CC0, so you can use them in commercial projects with no attribution needed.
+- **A simple object made to order:** nothing, and no account. You can use it in commercial projects. The objects come from ready patterns, not from AI.
 - **A custom model:** Mint Credits from your account. A build at Low quality uses up to 2,000 Credits, and a build never uses more than the limit you set. [Credit packs](https://mint.gg/packs) start at $5 for 5,000 Credits, one time, without a subscription.
 - **Your own models:** listing, viewing and downloading models you already made uses no Mint Credits.
 
@@ -61,5 +62,5 @@ The [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) page and [Mi
 ## Related Mint 3D tools & docs
 
 - **Browser AI 3D generation (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5):** [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator) · [Image to 3D](https://mint.gg/image-to-3d) · [Text to 3D](https://mint.gg/text-to-3d) · [Credit Packs from $5](https://mint.gg/packs) · [Pricing & Credits](https://docs.mint.gg/guides/pricing-credits-and-packs)
-- **Free local browser tools & CC0 3D models (no account):** [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB Editor](https://mint.gg/glb-editor) · [glTF validator](https://mint.gg/gltf-validator) · [Polygon Reducer](https://mint.gg/polygon-reducer) · [FBX Viewer](https://mint.gg/fbx-viewer) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [glTF to FBX](https://mint.gg/gltf-to-fbx) · [OBJ to GLB](https://mint.gg/obj-to-glb) · [GLB to STL](https://mint.gg/glb-to-stl) · [STL Repair](https://mint.gg/stl-repair) · [Game-Ready Assets Checklist](https://mint.gg/game-ready-assets) · [Free CC0 3D models (9,246)](https://mint.gg/free-3d-models?ref=github-antigravity-plugin) ([free GLB models](https://mint.gg/free-glb-models) · [free CC0 3D models](https://mint.gg/free-cc0-3d-models) · [Three.js](https://mint.gg/free-3d-models/for/three-js) · [Blender](https://mint.gg/free-3d-models/for/blender) · [STL](https://mint.gg/free-3d-models/format/stl) — 8,524 Mint originals + 722 external CC0 GLB imports; GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals)
+- **Free local browser tools & CC0 3D models (no account):** [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB Editor](https://mint.gg/glb-editor) · [glTF validator](https://mint.gg/gltf-validator) · [Polygon Reducer](https://mint.gg/polygon-reducer) · [FBX Viewer](https://mint.gg/fbx-viewer) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [glTF to FBX](https://mint.gg/gltf-to-fbx) · [OBJ to GLB](https://mint.gg/obj-to-glb) · [GLB to STL](https://mint.gg/glb-to-stl) · [STL Repair](https://mint.gg/stl-repair) · [Game-Ready Assets Checklist](https://mint.gg/game-ready-assets) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-antigravity-plugin) ([free GLB models](https://mint.gg/free-glb-models) · [free CC0 3D models](https://mint.gg/free-cc0-3d-models) · [Three.js](https://mint.gg/free-3d-models/for/three-js) · [Blender](https://mint.gg/free-3d-models/for/blender) · [STL](https://mint.gg/free-3d-models/format/stl) — GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals)
 - **MCP, API, comparisons & prompts:** [3D MCP server](https://mint.gg/3d-mcp-server) · [3D model API](https://mint.gg/3d-model-api) (REST API; Mint account + paid Credits for AI generation) · [Gemini & Antigravity docs](https://docs.mint.gg/integrations/gemini) · [3D-only MCP (`/mcp/3d`)](https://docs.mint.gg/integrations/mcp) · [Best 3D Tools by Task](https://mint.gg/best-3d-tools) · [Best AI 3D Model Generator (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) · [Meshy vs Tripo vs Rodin vs Hunyuan3D](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d) · [AI 3D Prompt Library (1,800 prompts)](https://mint.gg/prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide) · [Tool reference](https://mcp.mint.gg/docs) · [Privacy](https://docs.mint.gg/privacy) · [Support](https://docs.mint.gg/support)

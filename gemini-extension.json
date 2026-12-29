@@ -1,7 +1,7 @@
 {
   "name": "mint",
-  "version": "0.2.1",
-  "description": "Find free CC0 3D models, or build custom ones with Mint Credits.",
+  "version": "0.3.0",
+  "description": "Find free CC0 3D models and make simple ones to order, or build custom ones with Mint Credits.",
   "mcpServers": {
     "mint": {
       "type": "http",
