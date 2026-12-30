@@ -33,7 +33,13 @@ This one uses Mint Credits. It asks the assistant to tell you the cost and wait 
 agy plugin install https://github.com/mintdotgg/mint-antigravity-plugin
 ```
 
-Then open `/mcp`, select `mint`, and choose **Authenticate**. Review the requested access in the Mint consent screen. See [Connect Mint MCP to Gemini and Antigravity](https://docs.mint.gg/integrations/gemini) or the [Antigravity setup guide](https://mint.gg/guides/connect-mint-to-antigravity).
+Try a free model in chat first. If Mint is already connected, skip setup.
+
+> Use Mint’s search_free_3d_models to find a pine tree. Give me a direct GLB link and its license. Use no Credits.
+
+For your own assets or a paid build, sign in to Mint. In the CLI, open `/plugin`, select `mint` and choose **Sign in**. For a manually added server, open `/mcp`, select `mint`, press Enter and choose **Authenticate**.
+
+Review the requested access in your browser. If you see an authorization code, paste it only into Antigravity’s sign-in field. Keep it out of chat and project files. Then return to chat and repeat your request. See [Connect Mint MCP to Gemini and Antigravity](https://docs.mint.gg/integrations/gemini) or the [Antigravity setup guide](https://mint.gg/guides/connect-mint-to-antigravity).
 
 **No-account free MCP endpoints (no OAuth or Credits):** You can also add Mint's dedicated public endpoints directly in `.agents/mcp_config.json` or `agy mcp add --type http`:
 
