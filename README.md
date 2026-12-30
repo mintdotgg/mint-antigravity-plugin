@@ -35,6 +35,11 @@ agy plugin install https://github.com/mintdotgg/mint-antigravity-plugin
 
 Then open `/mcp`, select `mint`, and choose **Authenticate**. Review the requested access in the Mint consent screen. See [Connect Mint MCP to Gemini and Antigravity](https://docs.mint.gg/integrations/gemini) or the [Antigravity setup guide](https://mint.gg/guides/connect-mint-to-antigravity).
 
+**No-account free MCP endpoints (no OAuth or Credits):** You can also add Mint's dedicated public endpoints directly in `.agents/mcp_config.json` or `agy mcp add --type http`:
+
+- **Free CC0 3D Library (`https://mcp.mint.gg/mcp/library`):** search and preview 700+ human-made and scanned CC0 GLBs (`search_free_3d_models`, `show_free_3d_model`).
+- **3D Print Maker (`https://mcp.mint.gg/mcp/print`):** build 222 kinds of millimeter STL and colored 3MF parts from plain words (`make_3d_print`, `list_3d_prints`; plain geometry, not AI).
+
 ## Install in Gemini CLI
 
 ```sh
